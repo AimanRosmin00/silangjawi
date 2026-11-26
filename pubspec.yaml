@@ -1,0 +1,24 @@
+name: silangjawi
+description: Pengembaraan silang kata Jawi dan bos zombi untuk sekolah rendah.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/art/
+    - assets/audio/
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
+    - family: Jawi
+      fonts:
+        - asset: assets/fonts/NotoSansArabic.ttf
