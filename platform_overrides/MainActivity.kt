@@ -49,7 +49,7 @@ class MainActivity : FlutterActivity(), TextToSpeech.OnInitListener {
                             val volume = (args["volume"] as Number).toFloat().coerceIn(0f, 1f)
                             if (volume > 0f) {
                                 effect?.release()
-                                effect = assetPlayer(if (args["correct"] == true) "correct.wav" else "wrong.wav", false)
+                                effect = assetPlayer(if (args["correct"] == true) "alhamdulillah.m4a" else "astaghfirullah.m4a", false)
                                 effect?.setVolume(volume, volume)
                                 effect?.start()
                             }

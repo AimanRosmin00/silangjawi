@@ -8,7 +8,7 @@
     save(data) { try { localStorage.setItem('silangjawi.v1', data); return true; } catch (_) { return false; } },
     music(volume) { music.volume = Math.max(0, Math.min(1, volume)); if (volume === 0) music.pause(); else music.play().catch(() => {}); },
     effect(correct, volume) { if (effect) effect.pause(); if (volume <= 0) return;
-      effect = new Audio(new URL(correct ? 'correct.wav' : 'wrong.wav', root)); effect.volume = Math.min(1, Math.max(0, volume)); effect.play().catch(() => {}); },
+      effect = new Audio(new URL(correct ? 'alhamdulillah.m4a' : 'astaghfirullah.m4a', root)); effect.volume = Math.min(1, Math.max(0, volume)); effect.play().catch(() => {}); },
     speak(text) { if (!('speechSynthesis' in window)) return false;
       const voice = speechSynthesis.getVoices().find(v => /^ms([_-]|$)/i.test(v.lang));
       if (!voice) return false;
